@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <item
+        android:id="@+id/nav_inicio"
+        android:icon="@android:drawable/ic_dialog_info"
+        android:title="Inicio" />
+    <item
+        android:id="@+id/nav_jugadores"
+        android:icon="@android:drawable/ic_menu_search"
+        android:title="Jugadores" />
+    <item
+        android:id="@+id/nav_equipos"
+        android:icon="@android:drawable/ic_menu_compass"
+        android:title="Equipos" />
+    <item
+        android:id="@+id/nav_comparaciones"
+        android:icon="@android:drawable/ic_menu_agenda"
+        android:title="Comparar" />
+    <item
+        android:id="@+id/nav_perfil"
+        android:icon="@android:drawable/ic_menu_directions"
+        android:title="Perfil" />
+</menu>
